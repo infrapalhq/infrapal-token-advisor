@@ -24,7 +24,7 @@ Runs locally. No InfraPal account or hosted dashboard required.
 
 Claude Code provides visibility into session costs, but understanding what drives those costs can take more investigation.
 
-Token Advisor helps you explore where your tokens go — from repeated file reads and commands to model choices and growing context. It highlights potential inefficiencies and suggests practical improvements, whether that's a setting to review or a workflow habit to change.
+Token Advisor helps you explore where your tokens go considering factors such as repeated file reads and commands to model choices and growing context. It highlights potential inefficiencies and suggests practical improvements, whether that's a setting to review or a workflow habit to change.
 
 ## Get started
 
@@ -60,7 +60,7 @@ Review suggested improvements, track the changes you've made and monitor usage t
 </td>
 <td width="50%" valign="top">
 <b>Numbers you can check</b><br>
-Understand which insights are measured, which are inferred and which are estimated. Findings are classified as Measured, Likely or Estimated. <a href="docs/ACCURACY.md">The methodology is documented</a> so you can evaluate findings with confidence.<br><br>
+Findings are classified as Measured, Likely or Estimated. <a href="docs/ACCURACY.md">The methodology is documented</a> so you can evaluate findings with confidence.<br><br>
 <b>Ask Claude</b><br>
 Connect it to Claude Code and run <code>/infrapal-token-advisor:review</code> for
 more suggestions. It uses your Claude Code plan, so there's no API key to add.
